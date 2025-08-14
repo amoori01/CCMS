@@ -1,0 +1,25 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "df601d64-ddcc-4797-b86a-03255caecff1",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1754988273506"
+        }
+      },
+      "favorite": {
+        "name": ""
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {}
+      },
+      "connectionSecrets": "AAHs1yAfuiEDyuXdIMv4bKPBLp4r2tP0tV3GPACosIxh8taTqzRIkdyGksiCXuOd2M2xONB8V43P+eJywLc1ZajoEj3ergmRnVoepJi3gMAbhQ3seN8jIBGmL2adE2tM1TsUSVi3ymab89e6MHSCs6fFLBBXZMgcCTVBEE/q9l1ilQm4IDDP4PE93uY="
+    }
+  ]
+}
